@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Perpustakaan Digital Universitas Terbuka</title>
+  <meta name="description" content="Akses koleksi digital, e-journal internasional, dan repository ilmiah Universitas Terbuka.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#utama">Langsung ke konten</a>
+
+  <div class="topbar">
+    <div class="wrap">
+      <nav aria-label="Tautan cepat">
+        <a href="https://www.ut.ac.id/">ut.ac.id</a>
+        <a href="http://staff.ut.ac.id/">Blog UT</a>
+        <a href="https://jdih.ut.ac.id/">JDIH</a>
+        <a href="https://abakhus.ut.ac.id/">ABAKHUS</a>
+        <a href="https://pustaka.ut.ac.id/lib/panduan-ut/panduan-kunjungan-ke-perpustakaan/">Panduan</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#">
+        <span class="mark" aria-hidden="true">UT</span>
+        <span>Perpustakaan<small>Universitas Terbuka</small></span>
+      </a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" class="menu" aria-label="Menu utama">
+        <a href="#">Beranda</a>
+        <a href="https://pustaka.ut.ac.id/lib/profil-perpustakaan">Profil</a>
+        <div class="dd">
+          <button aria-expanded="false">Katalog</button>
+          <div class="dd-panel">
+            <a href="https://opac.ut.ac.id">Katalog OPAC</a>
+            <a href="https://pustaka.ut.ac.id/lib/pjj-corner/">PJJ Corner</a>
+            <a href="https://pustaka.ut.ac.id/lib/publikasi-ut/">Publikasi UT</a>
+            <a href="https://pustaka.ut.ac.id/lib/pustaka-pintar/">E-book Mobile</a>
+            <a href="https://pustaka.ut.ac.id/lib/catalog-e-book/">E-book Internasional</a>
+            <a href="https://onesearch.id/Search">Indonesia OneSearch</a>
+            <a href="https://pustaka.ut.ac.id/lib/referensi/">Referensi</a>
+          </div>
+        </div>
+        <a href="https://pustaka.ut.ac.id/lib/ruang-baca-virtual/">RBV</a>
+        <a href="https://pustaka.ut.ac.id/lib/oer/">SUAKA-UT</a>
+        <a href="https://pustaka.ut.ac.id/lib/e-resources/">E-Resources</a>
+        <div class="dd">
+          <button aria-expanded="false">Repository</button>
+          <div class="dd-panel">
+            <a href="https://pustaka.ut.ac.id/lib/unggah-repository/">Unggah Repository</a>
+            <a href="https://repository.ut.ac.id/view/divisions/">Repository UT</a>
+            <a href="https://student-repository.ut.ac.id/">Repositori Karil</a>
+          </div>
+        </div>
+        <a class="btn-cta" href="https://wa.me/6285111340984?text=Halo%20Perpustakaan%20UT,%20saya%20butuh%20bantuan">Hubungi kami</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="utama">
+    <!-- HERO: pencarian -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="tagline">Akses tak bertepi, literasi tanpa henti.</p>
+          <h1>Cari referensi, di mana pun kamu belajar.</h1>
+          <p class="lead">Jutaan koleksi digital, e-journal internasional, dan repository ilmiah. Terbuka 24 jam untuk seluruh civitas akademika UT.</p>
+          <div class="hero-links">
+            <a class="btn" href="http://sl.ut.ac.id/sso-eresources">Masuk MyAccess</a>
+            <a class="btn ghost" href="https://pustaka.ut.ac.id/lib/ruang-baca-virtual/">Buka RBV</a>
+            <a class="btn ghost" href="#video">Lihat video</a>
+          </div>
+        </div>
+
+        <form class="search" id="searchForm" role="search" aria-label="Pencarian koleksi">
+          <div class="tabs" role="tablist" aria-label="Pilih platform">
+            <button type="button" role="tab" aria-selected="true" data-src="onesearch">Semua</button>
+            <button type="button" role="tab" aria-selected="false" data-src="opac">OPAC</button>
+            <button type="button" role="tab" aria-selected="false" data-src="repo">Repository</button>
+            <button type="button" role="tab" aria-selected="false" data-src="karil">Karya Ilmiah</button>
+            <button type="button" role="tab" aria-selected="false" data-src="rbv">RBV</button>
+            <button type="button" role="tab" aria-selected="false" data-src="pjj">PJJ Corner</button>
+          </div>
+          <p class="hint" id="srcHint">Menelusuri koleksi perpustakaan, museum, dan arsip se-Indonesia lewat Indonesia OneSearch.</p>
+          <div class="field">
+            <label for="q" class="sr">Kata kunci</label>
+            <input id="q" name="q" type="search" placeholder="Judul, penulis, atau topik" autocomplete="off" required>
+            <button class="btn" type="submit">Cari</button>
+          </div>
+          <p class="recent" id="recent" hidden></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- LAYANAN -->
+    <section class="section" id="layanan">
+      <div class="wrap">
+        <h2>Layanan untuk mahasiswa dan dosen</h2>
+        <div class="grid g3">
+          <a class="card" href="https://pustaka.ut.ac.id/lib/ruang-baca-virtual/">
+            <h3>Ruang Baca Virtual</h3>
+            <p>Baca Buku Materi Pokok digital untuk semua program studi. Masuk dengan SSO Microsoft 365 atau UT-Online.</p>
+            <span class="more">Buka RBV</span>
+          </a>
+          <a class="card" href="https://opac.ut.ac.id">
+            <h3>Katalog OPAC</h3>
+            <p>Telusuri koleksi fisik dan digital: buku, jurnal, majalah, dan dokumen referensi.</p>
+            <span class="more">Cari koleksi</span>
+          </a>
+          <a class="card" href="https://pustaka.ut.ac.id/lib/e-resources/">
+            <h3>E-Resources</h3>
+            <p>E-journal, e-book, dan karya referensi online yang dilanggan Perpustakaan UT.</p>
+            <span class="more">Lihat e-resources</span>
+          </a>
+          <a class="card" href="https://repository.ut.ac.id">
+            <h3>Repository UT</h3>
+            <p>Tesis, disertasi, artikel, prosiding, dan laporan penelitian civitas akademika UT.</p>
+            <span class="more">Buka repository</span>
+          </a>
+          <a class="card" href="https://student-repository.ut.ac.id">
+            <h3>Karya Ilmiah Mahasiswa</h3>
+            <p>Tugas akhir, laporan praktik, dan karya tulis mahasiswa yang dapat dibaca terbuka.</p>
+            <span class="more">Buka karya ilmiah</span>
+          </a>
+          <a class="card" href="https://pustaka.ut.ac.id/lib/pustaka-pintar/">
+            <h3>Pustaka Pintar</h3>
+            <p>Baca buku digital secara offline lewat aplikasi di App Store dan Google Play.</p>
+            <span class="more">Unduh aplikasi</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- E-RESOURCES -->
+    <section class="section alt" id="eresources">
+      <div class="wrap">
+        <div class="head-row">
+          <div>
+            <h2>Database dan jurnal internasional</h2>
+            <p class="sub">Aktifkan akses lewat MyAccess, lalu buka platform yang kamu butuhkan.</p>
+          </div>
+          <a class="link" href="https://pustaka.ut.ac.id/lib/e-resources/">Semua e-resources</a>
+        </div>
+        <ul class="er-list">
+          <li><a href="https://sl.ut.ac.id/ejournal-wiley"><strong>Wiley</strong><span>Jurnal dan e-book multinasional</span></a></li>
+          <li><a href="https://sl.ut.ac.id/ejournal-sciencedirect"><strong>ScienceDirect</strong><span>Jurnal Elsevier</span></a></li>
+          <li><a href="https://sl.ut.ac.id/scopus"><strong>Scopus</strong><span>Database sitasi internasional</span></a></li>
+          <li><a href="https://sl.ut.ac.id/ejournal2023-proquest"><strong>ProQuest</strong><span>Jurnal dan disertasi internasional</span></a></li>
+          <li><a href="https://sl.ut.ac.id/ejournal-jstor"><strong>JSTOR</strong><span>Arsip jurnal akademik</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ANGKA -->
+    <section class="stats" aria-label="Perpustakaan UT dalam angka">
+      <div class="wrap stats-grid">
+        <div><b data-count="0">0</b><span>Koleksi digital</span></div>
+        <div><b data-count="0">0</b><span>Koleksi cetak</span></div>
+        <div><b data-count="0">0</b><span>Repository</span></div>
+      </div>
+      <p class="wrap note">Isi angka pada atribut <code>data-count</code> di <code>index.html</code> sesuai data statistik terbaru.</p>
+    </section>
+
+    <!-- BERITA -->
+    <section class="section" id="berita">
+      <div class="wrap">
+        <div class="head-row">
+          <h2>Kabar terbaru perpustakaan</h2>
+          <a class="link" href="https://pustaka.ut.ac.id/lib/berita/">Semua berita</a>
+        </div>
+        <div class="news" id="newsList"></div>
+      </div>
+    </section>
+
+    <!-- VIDEO -->
+    <section class="section alt" id="video">
+      <div class="wrap">
+        <div class="head-row">
+          <h2>Kenali perpustakaan lewat video</h2>
+          <a class="link" href="https://pustaka.ut.ac.id/lib/video/">Semua video</a>
+        </div>
+        <div class="grid g3" id="videoList"></div>
+      </div>
+    </section>
+
+    <!-- FORMULIR -->
+    <section class="section" id="formulir">
+      <div class="wrap">
+        <h2>Ajukan permohonan layanan</h2>
+        <ul class="forms">
+          <li><a href="https://sl.ut.ac.id/form-akses-eresources"><strong>Akses e-resources</strong><span>Aktivasi ScienceDirect, Scopus, ProQuest, dan lainnya</span></a></li>
+          <li><a href="https://sl.ut.ac.id/Form-Permintaan-Koleksi"><strong>Usulan koleksi</strong><span>Rekomendasikan buku atau jurnal baru</span></a></li>
+          <li><a href="https://sl.ut.ac.id/Form-Peminjaman-RuangPerpus"><strong>Peminjaman ruang</strong><span>Ruang baca, ruang diskusi, atau fasilitas lain</span></a></li>
+          <li><a href="https://sl.ut.ac.id/Permohonan-Fulltext-RepositoryUT"><strong>Akses fulltext repository</strong><span>Minta akses koleksi fulltext Repository UT</span></a></li>
+          <li><a href="https://sl.ut.ac.id/survei-layanan-perpustakaan"><strong>Survei kepuasan</strong><span>Bantu kami meningkatkan layanan</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section alt" id="faq">
+      <div class="wrap narrow">
+        <h2>Pertanyaan yang sering diajukan</h2>
+        <div id="faqList"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="kontak">
+    <div class="wrap foot-grid">
+      <div>
+        <h3>Perpustakaan UT</h3>
+        <address>jalan acikiwir<br>ciawi, bogor timur<br>
+          <a href="mailto:pustaka@ecampus.ut.ac.id">pustaka@ecampus.ut.ac.id</a><br>(021) 7490941 ext. 2204</address>
+        <p><a href="https://maps.app.goo.gl/48uZymqoz64bFZUs7">Buka di Maps</a></p>
+      </div>
+      <div>
+        <h3>Jam layanan</h3>
+        <dl class="hours">
+          <dt>Sirkulasi</dt><dd>Senin–Kamis 08.30–16.30<br>Istirahat 11.30–13.30</dd>
+          <dt>Streaming digital</dt><dd>Senin–Minggu 08.00–16.30</dd>
+        </dl>
+      </div>
+      <div>
+        <h3>Kontak</h3>
+        <ul>
+          <li>Halo-UT 1500024</li>
+          <li><a href="https://wa.me/6285141521171">Chat WhatsApp</a></li>
+        </ul>
+        <h3 class="mt">Media sosial</h3>
+        <ul class="social">
+          <li><a href="https://www.instagram.com/perpustakaan.ut/">Instagram</a></li>
+          <li><a href="https://www.facebook.com/perpustakaan.univterbuka">Facebook</a></li>
+          <li><a href="https://x.com/libraryUT">X</a></li>
+          <li><a href="https://www.youtube.com/channel/UCoUPOCg0m4hGeHW_VP-q6QA/videos">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="wrap copy">© 2026 Perpustakaan Universitas Terbuka. Situs ini adalah contoh desain berdasarkan pustaka.ut.ac.id/lib.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
